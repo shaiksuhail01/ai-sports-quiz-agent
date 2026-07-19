@@ -1,0 +1,381 @@
+[
+  {
+    "sport": "Cricket",
+    "category": "History",
+    "fact": "The first officially recognized Test cricket match was played between Australia and England at the Melbourne Cricket Ground in March 1877. Australia won by 45 runs."
+  },
+  {
+    "sport": "Cricket",
+    "category": "Championships",
+    "fact": "India won its first ICC Cricket World Cup in 1983 under captain Kapil Dev, defeating the West Indies in the final at Lord's."
+  },
+  {
+    "sport": "Cricket",
+    "category": "Records",
+    "fact": "Sachin Tendulkar became the first cricketer to score 100 international centuries across Test and One Day International cricket."
+  },
+  {
+    "sport": "Cricket",
+    "category": "Records",
+    "fact": "Brian Lara holds the record for the highest individual score in Test cricket, scoring 400 not out for the West Indies against England in 2004."
+  },
+  {
+    "sport": "Cricket",
+    "category": "History",
+    "fact": "The first men's Cricket World Cup was held in England in 1975, and the West Indies won the tournament."
+  },
+  {
+    "sport": "Cricket",
+    "category": "Championships",
+    "fact": "India won the inaugural ICC Men's T20 World Cup in 2007, defeating Pakistan in the final in Johannesburg."
+  },
+  {
+    "sport": "Cricket",
+    "category": "Players",
+    "fact": "Muttiah Muralitharan holds the record for the most wickets in men's Test cricket with 800 wickets."
+  },
+  {
+    "sport": "Cricket",
+    "category": "Rules",
+    "fact": "A standard over in modern international cricket consists of six legal deliveries bowled by one bowler."
+  },
+  {
+    "sport": "Cricket",
+    "category": "Rules",
+    "fact": "A cricket team fields eleven players, and matches are contested between two teams."
+  },
+  {
+    "sport": "Cricket",
+    "category": "Formats",
+    "fact": "Test cricket can be played for up to five days, while One Day Internationals generally allow each team a maximum of 50 overs."
+  },
+  {
+    "sport": "Cricket",
+    "category": "Formats",
+    "fact": "In a standard Twenty20 cricket match, each team is generally limited to a maximum of 20 overs."
+  },
+  {
+    "sport": "Cricket",
+    "category": "Venues",
+    "fact": "Lord's Cricket Ground is located in London and is widely known as the Home of Cricket."
+  },
+  {
+    "sport": "Cricket",
+    "category": "Championships",
+    "fact": "Australia won the men's Cricket World Cup in 1987, becoming the first team other than the West Indies to win the tournament."
+  },
+  {
+    "sport": "Cricket",
+    "category": "History",
+    "fact": "The Ashes is a Test cricket series traditionally contested between England and Australia."
+  },
+  {
+    "sport": "Cricket",
+    "category": "Rules",
+    "fact": "A batter who scores 100 or more runs in a single innings is credited with a century."
+  },
+
+  {
+    "sport": "Football",
+    "category": "History",
+    "fact": "The first FIFA World Cup was held in Uruguay in 1930, and Uruguay won the tournament by defeating Argentina in the final."
+  },
+  {
+    "sport": "Football",
+    "category": "Championships",
+    "fact": "Brazil has won the men's FIFA World Cup five times, with titles in 1958, 1962, 1970, 1994, and 2002."
+  },
+  {
+    "sport": "Football",
+    "category": "Players",
+    "fact": "Pelé won three FIFA World Cups with Brazil, in 1958, 1962, and 1970."
+  },
+  {
+    "sport": "Football",
+    "category": "Championships",
+    "fact": "Argentina won the 2022 FIFA World Cup in Qatar after defeating France in the final on penalties following a 3-3 draw after extra time."
+  },
+  {
+    "sport": "Football",
+    "category": "Rules",
+    "fact": "A standard association football team has eleven players on the field, including one goalkeeper."
+  },
+  {
+    "sport": "Football",
+    "category": "Rules",
+    "fact": "A standard association football match consists of two 45-minute halves, excluding added time and any extra time when required."
+  },
+  {
+    "sport": "Football",
+    "category": "Rules",
+    "fact": "A red card results in a player being sent off, and that player cannot be replaced during the match."
+  },
+  {
+    "sport": "Football",
+    "category": "Competitions",
+    "fact": "The UEFA Champions League is Europe's leading annual club football competition organized by UEFA."
+  },
+  {
+    "sport": "Football",
+    "category": "Competitions",
+    "fact": "The Copa América is the major men's international football championship for national teams in South America."
+  },
+  {
+    "sport": "Football",
+    "category": "History",
+    "fact": "England won its first men's FIFA World Cup in 1966, defeating West Germany in the final at Wembley Stadium."
+  },
+  {
+    "sport": "Football",
+    "category": "Players",
+    "fact": "Lionel Messi captained Argentina to victory at the 2022 FIFA World Cup."
+  },
+  {
+    "sport": "Football",
+    "category": "Terminology",
+    "fact": "A hat-trick in football occurs when a player scores three goals in a single match."
+  },
+  {
+    "sport": "Football",
+    "category": "Rules",
+    "fact": "A penalty kick is taken from the penalty mark, which is 12 yards or approximately 11 metres from the goal line."
+  },
+  {
+    "sport": "Football",
+    "category": "Championships",
+    "fact": "Spain won its first men's FIFA World Cup in 2010 by defeating the Netherlands 1-0 after extra time in the final."
+  },
+  {
+    "sport": "Football",
+    "category": "History",
+    "fact": "The FIFA World Cup is generally held every four years."
+  },
+
+  {
+    "sport": "Tennis",
+    "category": "Competitions",
+    "fact": "The four Grand Slam tennis tournaments are the Australian Open, French Open, Wimbledon, and US Open."
+  },
+  {
+    "sport": "Tennis",
+    "category": "History",
+    "fact": "Wimbledon was first held in 1877 and is the oldest of the four Grand Slam tennis tournaments."
+  },
+  {
+    "sport": "Tennis",
+    "category": "Surfaces",
+    "fact": "Wimbledon is played on grass courts."
+  },
+  {
+    "sport": "Tennis",
+    "category": "Surfaces",
+    "fact": "The French Open is played on clay courts at Roland-Garros in Paris."
+  },
+  {
+    "sport": "Tennis",
+    "category": "Surfaces",
+    "fact": "The Australian Open and US Open are played on hard courts."
+  },
+  {
+    "sport": "Tennis",
+    "category": "Rules",
+    "fact": "In standard tennis scoring, the points progress from love to 15, 30, and 40 before a player can win a game."
+  },
+  {
+    "sport": "Tennis",
+    "category": "Terminology",
+    "fact": "In tennis, the term love represents a score of zero."
+  },
+  {
+    "sport": "Tennis",
+    "category": "Rules",
+    "fact": "An ace is a legal serve that the receiver fails to touch with the racket."
+  },
+  {
+    "sport": "Tennis",
+    "category": "Competitions",
+    "fact": "The Davis Cup is a major international men's team tennis competition."
+  },
+  {
+    "sport": "Tennis",
+    "category": "Competitions",
+    "fact": "The Billie Jean King Cup is a major international women's team tennis competition."
+  },
+  {
+    "sport": "Tennis",
+    "category": "Players",
+    "fact": "Steffi Graf completed the Golden Slam in 1988 by winning all four Grand Slam singles titles and the Olympic singles gold medal in the same calendar year."
+  },
+  {
+    "sport": "Tennis",
+    "category": "Players",
+    "fact": "Rod Laver won all four major singles championships in the same calendar year twice, in 1962 and 1969."
+  },
+  {
+    "sport": "Tennis",
+    "category": "Rules",
+    "fact": "A player normally needs to win at least six games and lead by at least two games to win a traditional tennis set, although tie-break rules vary by competition."
+  },
+  {
+    "sport": "Tennis",
+    "category": "History",
+    "fact": "Tennis returned as a full medal sport at the Summer Olympics in 1988."
+  },
+  {
+    "sport": "Tennis",
+    "category": "Terminology",
+    "fact": "A break of serve occurs when the receiving player wins a game in which the opponent is serving."
+  },
+
+  {
+    "sport": "Badminton",
+    "category": "History",
+    "fact": "Badminton became an official Olympic medal sport at the 1992 Summer Olympics in Barcelona."
+  },
+  {
+    "sport": "Badminton",
+    "category": "Rules",
+    "fact": "Modern badminton uses rally scoring, and a standard game is played to 21 points."
+  },
+  {
+    "sport": "Badminton",
+    "category": "Rules",
+    "fact": "A badminton match is normally played as the best of three games."
+  },
+  {
+    "sport": "Badminton",
+    "category": "Equipment",
+    "fact": "Badminton is played using rackets and a shuttlecock rather than a ball."
+  },
+  {
+    "sport": "Badminton",
+    "category": "Competitions",
+    "fact": "The Thomas Cup is the world men's team badminton championship."
+  },
+  {
+    "sport": "Badminton",
+    "category": "Competitions",
+    "fact": "The Uber Cup is the world women's team badminton championship."
+  },
+  {
+    "sport": "Badminton",
+    "category": "Competitions",
+    "fact": "The Sudirman Cup is the world mixed team badminton championship."
+  },
+  {
+    "sport": "Badminton",
+    "category": "Championships",
+    "fact": "India won its first Thomas Cup title in 2022 by defeating Indonesia in the final."
+  },
+  {
+    "sport": "Badminton",
+    "category": "Players",
+    "fact": "P. V. Sindhu became the first Indian woman to win an Olympic silver medal when she finished runner-up in women's singles badminton at the 2016 Rio Olympics."
+  },
+  {
+    "sport": "Badminton",
+    "category": "Players",
+    "fact": "P. V. Sindhu won the women's singles title at the 2019 BWF World Championships."
+  },
+  {
+    "sport": "Badminton",
+    "category": "Players",
+    "fact": "Saina Nehwal won a bronze medal in women's singles badminton at the 2012 London Olympics."
+  },
+  {
+    "sport": "Badminton",
+    "category": "Organizations",
+    "fact": "The Badminton World Federation, commonly known as the BWF, is the international governing body for badminton."
+  },
+  {
+    "sport": "Badminton",
+    "category": "Rules",
+    "fact": "At 20-all in a badminton game, a side generally must gain a two-point lead to win, unless the score reaches 29-all, when the side scoring the 30th point wins."
+  },
+  {
+    "sport": "Badminton",
+    "category": "Disciplines",
+    "fact": "Major badminton disciplines include men's singles, women's singles, men's doubles, women's doubles, and mixed doubles."
+  },
+  {
+    "sport": "Badminton",
+    "category": "Terminology",
+    "fact": "A smash in badminton is a powerful downward attacking shot intended to make the shuttle difficult for the opponent to return."
+  },
+
+  {
+    "sport": "Basketball",
+    "category": "History",
+    "fact": "Basketball was invented by James Naismith in 1891 in Springfield, Massachusetts."
+  },
+  {
+    "sport": "Basketball",
+    "category": "History",
+    "fact": "Basketball became an official Olympic medal sport for men at the 1936 Berlin Olympics."
+  },
+  {
+    "sport": "Basketball",
+    "category": "Rules",
+    "fact": "A basketball team has five players from each side on the court at one time during normal play."
+  },
+  {
+    "sport": "Basketball",
+    "category": "Rules",
+    "fact": "A successful free throw is worth one point."
+  },
+  {
+    "sport": "Basketball",
+    "category": "Rules",
+    "fact": "A field goal made from beyond the three-point line is worth three points."
+  },
+  {
+    "sport": "Basketball",
+    "category": "Rules",
+    "fact": "A regular NBA game consists of four 12-minute quarters."
+  },
+  {
+    "sport": "Basketball",
+    "category": "Rules",
+    "fact": "Under FIBA rules, a standard basketball game consists of four 10-minute quarters."
+  },
+  {
+    "sport": "Basketball",
+    "category": "Organizations",
+    "fact": "The NBA stands for the National Basketball Association."
+  },
+  {
+    "sport": "Basketball",
+    "category": "Organizations",
+    "fact": "FIBA is the international governing body for basketball."
+  },
+  {
+    "sport": "Basketball",
+    "category": "Terminology",
+    "fact": "A triple-double occurs when a player records double-digit totals in three statistical categories in a single game."
+  },
+  {
+    "sport": "Basketball",
+    "category": "Terminology",
+    "fact": "A rebound is credited when a player gains possession of the ball after a missed field goal or free throw."
+  },
+  {
+    "sport": "Basketball",
+    "category": "Rules",
+    "fact": "The shot clock in the NBA and under FIBA rules generally gives the offensive team 24 seconds to attempt a shot."
+  },
+  {
+    "sport": "Basketball",
+    "category": "Players",
+    "fact": "Michael Jordan won six NBA championships with the Chicago Bulls."
+  },
+  {
+    "sport": "Basketball",
+    "category": "Players",
+    "fact": "Wilt Chamberlain scored 100 points in an NBA game for the Philadelphia Warriors against the New York Knicks in 1962."
+  },
+  {
+    "sport": "Basketball",
+    "category": "History",
+    "fact": "The first Basketball World Championship organized by FIBA was held in Argentina in 1950, and Argentina won the tournament."
+  }
+]
